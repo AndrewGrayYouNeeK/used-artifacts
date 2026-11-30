@@ -19,8 +19,11 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Used Artifacts",
+  title: "Used Artifacts™",
   description: "A marketplace for buying and selling used artifacts with verified provenance.",
+  openGraph: {
+    title: "Used Artifacts™",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -33,7 +36,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <footer className="border-t border-stone-200 py-6 text-center text-xs text-stone-500">
-          Used Artifacts · Closed beta · Every listing carries a signed provenance statement.
+          <p>Used Artifacts™ · Closed beta · Every listing carries a signed provenance statement.</p>
+          <p className="mt-2">YouNeeK™ · © 2026 Andrew Gray</p>
         </footer>
       </body>
     </html>

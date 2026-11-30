@@ -1,4 +1,4 @@
-# used-artifacts
+# Used Artifacts™
 
 Used Artifacts: a marketplace for buying and selling used artifacts, with ID-verified sellers, signed provenance statements, payment held until delivery, and the Beta Founder badge program.
 
@@ -69,3 +69,5 @@ npm run build
 ```
 
 CI (`.github/workflows/ci.yml`) runs all of these against a Postgres 16 service.
+
+YouNeeK™ · © 2026 Andrew Gray
