@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   experimental: {
+    agentUpgrade: "security",
     // Listing photos are downscaled in the browser first; this covers up to 8 of them.
     serverActions: { bodySizeLimit: "12mb" },
   },
