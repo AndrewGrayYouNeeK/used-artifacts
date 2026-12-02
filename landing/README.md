@@ -28,3 +28,5 @@ npx wrangler deploy
 ```
 
 Do not add `routes` or a custom domain to `wrangler.jsonc`. The domain binding already exists in the dashboard, and a Wrangler config that lists routes can overwrite dashboard routes.
+
+The coming-soon page also includes a short promo video (`public/promo.mp4`, H.264 + AAC, faststart) and its poster (`public/promo.jpg`), shown under the slogan. The visitor has to press play; the clip does not autoplay.
