@@ -8,7 +8,7 @@ export function SiteHeader() {
     <header className="border-b border-stone-200 bg-white/70 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <Link href="/" className="font-serif text-xl font-semibold tracking-tight">
-          Used Artifacts
+          Used Artifacts™
         </Link>
         <Suspense fallback={<span className="h-5 w-24 animate-pulse rounded bg-stone-200" />}>
           <UserMenu />
